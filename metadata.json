@@ -1,0 +1,6 @@
+{
+  "name": "Photo Landmark Tour Guide",
+  "description": "Take or upload a photo of a city landmark, identify it using AI, discover its history via search grounding, and watch a narrated AR-style clip.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
